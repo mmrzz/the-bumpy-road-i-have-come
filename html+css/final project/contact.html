@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UFT-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="mMRZz">
+        <meta name="description" content="Taco Bell Webpage">
+        <title>Taco Bells Shop</title>
+        <link rel="stylesheet" href="main.css" type="text/css">
+        <link rel="icon" href="img/icon.png">
+        <script src="js/main.js" defer></script>
+    </head>
+<body>
+    <header class="head">
+        <h1 class="header__h1">Taco Bells</h1>
+        <nav aria-label="hours-navs" class="header__nav">
+            <ul class="header__ul">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="index.html#menu">Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Hours</a>
+                </li>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <figure>
+            <img src="img/pexels-alex-andrews-271121-821754.jpg" alt="contact us" title="here you can say to us what you want" width="1280" height="960">
+            <figcaption class="offscreen">
+                Contact us
+            </figcaption>
+        </figure>
+    </section>
+    <main class="main">
+        <article class="main__article">
+                <h2>Where is our shop</h2>
+                <address>
+                    Bahia Petempich Puerto Morelos, Mexico<br>
+                    Colonia Morelos, México 77580
+                </address>
+                <p>
+                    Phone: <a href="tel:555-555-5555">555-555-5555</a>
+                </p>
+        </article>
+        <hr>
+        <article id="ways contact us" class="main__article contact">
+                <h2 class="contact__h2">our contact form</h2>
+                <form action="https://httpbin.org/get" class="contact__form">
+                    <fieldset class="contact__fieldset">
+                        <legend class="offscreen">send us your message</legend>
+                        <p class="contact__p">
+                            <label class="contact__label" for="Name">Name:</label>
+                            <input class="contact__input" type="text" name="Name" id="Name" autocomplete="on" placeholder="mMRZz" autofocus>
+                        </p>
+                        <p class="contact__p">
+                            <label class="contact__label" for="email">Email:</label>
+                            <input class="contact__input" type="email" name="emailAddress" id="email" autocomplete="on" placeholder="***@gmail.com" pattern=".+@gmail\.com" required>
+                        </p>
+                        <p class="contact__p">
+                            <label class="contact__label" for="note">send us a message</label>
+                            <br>
+                            <textarea class="contact__textarea" type="message" id="note" cols="29" rows="8" placeholder="We are all ears..."></textarea>
+                        </p>
+                    </fieldset>
+                    <button class="contact__button" type="submit">send</button>
+                    <button class="contact__button" type="reset">reset</button>
+                </form>
+                <p class="BackToTop center"><a href="#">Back to Top</a></p>
+            </article>
+
+    </main>
+    <footer class="footer">
+            <p>
+                <span class="nowrap">Copyrights &copy<time id="year"></time></span></span>
+                <span class="nowrap">Taco Bells</span>
+            </p>
+    </footer>
+</body>
+</html>

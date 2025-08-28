@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poetsen+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0.47rem;
+    font-family: "Poetsen One", sans-serif;
+    text-align: center;
+    
+}
+
+nav {
+    border: 2px solid #333;
+    border-radius: 2.1rem;
+    margin: 0 auto 1rem;
+    max-width: 500px;
+    font-size: 3rem;
+    line-height: 6rem;
+}
+
+h2 {
+    padding: 1rem;
+    color: #333;
+    background-color: lightcoral;
+    border-radius: 2rem 2rem 0 0;
+}
+
+h2:hover {
+    background-color: rgba(240, 128, 128, 0.721);
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    border-top: 1px solid #333;
+}
+
+li a {
+    display: block;
+}
+
+li a, li a:visited {
+    text-decoration: none;
+    color: #333;
+}
+
+li a:hover, li a:focus {
+    background: #333;
+    color: whitesmoke;
+}
+
+li:last-child a {
+    border-radius: 0 0 2rem 2rem;
+}
+
+p {
+    font-family: fantasy;
+    color: #333;
+    font-size: 0.7rem;
+}
+
+a {
+    color: rgb(40, 40, 247);
+}

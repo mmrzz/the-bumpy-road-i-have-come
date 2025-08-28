@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UFT-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="mMRZz">
+        <meta name="description" content="Taco Bell Webpage">
+        <title>Taco Bells Shop</title>
+        <link rel="stylesheet" href="main.css" type="text/css">
+        <link rel="icon" href="img/icon.png">
+        <script src="js/main.js" defer></script>
+    </head>
+
+    <body>
+        <header class="header">
+            <h1 class="header__h1">Taco Bells</h1>
+            <nav aria-label="main" class="header__nav">
+                <ul class="header__ul">
+                    <li>
+                        <a href="#menu">Menu</a>
+                    </li>
+                    <li>
+                        <a href="hours.html">hours</a>
+                    </li>
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h2 class="hero__h2">Bienvenidos!</h2>
+            <figure>
+                <img src="img/pexels-chitokan-2092507.jpg" alt="tacos for you" title="hard shlls soft inside" width="1279" height="854">
+                <figcaption class="offscreen">
+                    deliciesous Tacos
+                </figcaption>
+            </figure>
+        </section>
+        <main class="main">
+            <article id="menu" class="main__article menu">
+
+                <h2 class="menu__h2">What you can order here</h2>
+                <table class="menu__container">
+                    <caption class="offscreen">bell's of tacos</caption>
+                    <thead>
+                        <tr>
+                            <th class="menu__header" scope="col">Tacos</th>
+                            <th class="menu__header" scope="col">quantity</th>
+                            <th class="menu__header" scope="col">price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th class="menu__item menu__cr" scope="row" rowspan="3">Crunchy</th>
+                            <td class="menu__item">1</td>
+                            <td class="menu__item">$1.50</td>
+                        </tr>
+                        <tr>
+                            <td class="menu__item">2</td>
+                            <td class="menu__item">$2.50</td>
+                        </tr>
+                        <tr>
+                            <td class="menu__item">3</td>
+                            <td class="menu__item">$3.25</td>
+                        </tr>
+                        <tr>
+                            <th class="menu__item menu__so" scope="row" rowspan="3">Soft</th>
+                            <td class="menu__item">1</td>
+                            <td class="menu__item">$2.00</td>
+                        </tr>
+                        <tr>
+                            <td class="menu__item">2</td>
+                            <td class="menu__item">$3.50</td>
+                        </tr>
+                        <tr>
+                            <td class="menu__item">3</td>
+                            <td class="menu__item">$4.50</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <th class="menu__item menu__cs" colspan="2">Chips and Salsa</th>
+                        <td class="menu__item">+$2</td>
+                    </tfoot>
+                </table>
+                <p class="BackToTop center"><a href="#">Back to Top</a></p>
+            </article>
+        </main>
+        <footer class="footer">
+            <p>
+                <span class="nowrap">Copyrights &copy <time id="year"></time></span>
+                <span class="nowrap">Taco Bells</span>
+            </p>
+        </footer>
+    </body>
+</html>
