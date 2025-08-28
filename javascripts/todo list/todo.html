@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>ToDo list</title>
+		<link rel="stylesheet" href="styleTODO.css" />
+	</head>
+	<body>
+		<h1>ToDo list</h1>
+
+		<div class="css-grid">
+			<input
+				type="text"
+				placeholder="ToDo name"
+				class="js-input name-input"
+				onkeydown="
+        if (event.key === 'Enter') {
+            addToDo()
+    }" />
+
+			<input type="date" class="js-dueDate date-input" />
+
+			<button
+				class="add-button"
+				onclick="
+        addToDo()
+    ">
+				Add
+			</button>
+		</div>
+
+		<div class="js-list css-grid"></div>
+
+		<script src="ToDo.js"></script>
+	</body>
+</html>

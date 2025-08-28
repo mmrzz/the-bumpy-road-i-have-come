@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>rock paper scissors</title>
+</head>
+<body>
+    <h1>Rock Paper scissors</h1>
+    <div class="main">
+        <button onclick="  
+            you = 'rock'
+            computer = computerMove()
+            whoWon(you, computer) 
+        ">Rock</button>
+        <button onclick="
+            you = 'paper'
+            computer = computerMove()
+            whoWon(you, computer)         
+            ">Paper</button>
+        <button onclick="
+            you = 'scissors'
+            computer = computerMove()
+            whoWon(you, computer)
+        ">scissors</button>
+        </div>
+        <div class="reset">
+        <button onclick="
+            score.wins = 0;
+            score.losses = 0;
+            score.ties = 0;
+            localStorage.removeItem('score')
+            updateScore()
+        ">reset score</button>
+        </div>
+        <div class="result">
+            <p class="js-result"></p>
+            <p class="js-moves"></p>
+            <p class="js-score"></p>
+        </div>
+        <button class="auto-play-button" onclick="
+            autoplay()
+        ">Auto Play</button>
+    <script src="index.js"></script>
+</body>
+</html>
