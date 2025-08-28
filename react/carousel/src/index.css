@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  background-image: url("../public/back-ground.png");
+ 
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  height: 100%;
+  max-width: 85vw;
+  text-align: center;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-evenly;
+}
+h1, h2, p {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  color: hwb(271 81% 3%); 
+  font-family: 'Pacifico', cursive;
+  text-shadow:
+
+    0 0 20px #c084fc,
+    0 0 40px #c084fc,
+    0 0 60px #a855f7;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 5vw, 3rem);
+}
+
+p {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin-bottom: 20px;
+}
+
+
+.cafe-carousel-container {
+  position: relative;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-scroll {
+  width: 100%;
+  padding-top: 6rem;
+  padding-bottom: 1rem ;
+  display: flex;
+  gap: 20px;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  -webkit-mask-image: linear-gradient(to left, transparent, black 20%, black 80%, transparent);
+  mask-image: linear-gradient(to left, transparent, black 21%, black 79%, transparent);
+}
+.carousel-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.active {
+  z-index: 15;
+  opacity: 1 !important;
+  transition: opacity 2s;
+}
+
+
+img {
+  scroll-snap-align: center;
+  
+  width: clamp(240px, 40%, 320px);
+  aspect-ratio: 2/3;
+  border-radius: 20px;
+  box-shadow:
+
+    0 0 20px rgba(192, 132, 252, 0.5),
+    0 0 40px rgba(192, 132, 252, 0.2);
+}
+
+
+.nav-button {
+  position: absolute;
+  height: 70px;
+  aspect-ratio: 1/1;
+  font-size: 3rem;
+  background-color: #a855f7;
+  color: white;
+  border-radius: 50%;
+  border: none;
+  box-shadow: 0 5px 35px hwb(271 60% 3%);
+  z-index: 10;
+  transform: translateY(2.5rem);
+  opacity: 0.6;
+}
+.nav-button.left {
+  left: 20%;
+
+}
+.nav-button.right {
+  right: 20%;
+}
+
+@media (width <= 900px) {
+
+  .nav-button {
+    display: none;
+  }
+
+  .carousel-scroll {
+      -webkit-mask-image: linear-gradient(to left, transparent, black 5%, black 95%, transparent);
+  mask-image: linear-gradient(to left, transparent, black 5%, black 95%, transparent);
+  }
+  
+}
+

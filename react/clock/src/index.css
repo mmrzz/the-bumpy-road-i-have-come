@@ -1,0 +1,23 @@
+body {
+  font-family: fantasy;
+  font-size: 4.2rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+div {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+span {
+  display: inline-block;
+  padding: 10px;
+  border: 10px black solid;
+  border-radius: 10px;
+  width: 370px;
+  height: 75px
+}
